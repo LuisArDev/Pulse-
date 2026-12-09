@@ -1,3 +1,5 @@
+
+
 # 🟣 Twitch Legacy
 
 🌐 **Language / Idioma:** **🇺🇸 English** | [🇧🇷 Português (BR)](README.pt-BR.md)
@@ -30,7 +32,7 @@ With official Twitch app support ending for older iOS versions, many fully funct
 
 | Home Screen | Live Streams List | Live Player |
 | :---: | :---: | :---: |
-| ![Home Screen](screenshots/home.png) | ![Live Streams](screenshots/lives.png) | ![Player](screenshots/player.png) |
+| ![Home Screen](<img width="1024" height="768" alt="IMG_6449" src="https://github.com/user-attachments/assets/edc107c1-7b92-48d9-b157-4d0bac2ab4d1" />) | ![Live Streams](screenshots/lives.png) | ![Player](screenshots/player.png) |
 
 ---
 
