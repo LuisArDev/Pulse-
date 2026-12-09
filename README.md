@@ -1,3 +1,5 @@
+<img width="1254" height="1254" alt="FE702731-8289-44A7-BACE-6667F8D53314" src="https://github.com/user-attachments/assets/3c20eba5-cd5e-474d-93fc-b846fe44fe1e" />
+
 
 
 # 🟣 Twitch Legacy
