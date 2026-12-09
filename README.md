@@ -2,7 +2,7 @@
 
 
 
-# 🟣 Twitch Legacy
+# 🟣 Pulse
 
 🌐 **Language / Idioma:** **🇺🇸 English** | [🇧🇷 Português (BR)](README.pt-BR.md)
 
